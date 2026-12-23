@@ -12,9 +12,9 @@ pattern is Pay on Complete: https://thetribunl.com/pay-on-complete/
 
 ## Status, honestly
 
-Source published Dec 22, 2026. Not published to PyPI yet, not listed in any Google ADK catalog or community repo, and no live proof spend has run. Mock tests 40/40 with fake client and fake google.adk: no network, no judge spend, no framework install. Wrappers follow documented ADK shapes but have not yet been run against an installed google-adk release. Installed-SDK check, package-shape decision, CLA/catalog PR, and a founder PyPI publish token come before any release claim.
+tribunl-google-adk 0.1.0 is live on PyPI as of Dec 23, 2026:  `pip install tribunl-google-adk`. Tests pass 40/40 with google-adk 2.17.1. The catalog PR is pending CLA, so it is not listed yet. Live proof is still pending.
 
-## Install (after publish, not yet)
+## Install
 
 ```bash
 pip install tribunl-google-adk
