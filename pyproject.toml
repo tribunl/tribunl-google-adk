@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tribunl-google-adk"
+version = "0.1.0"
+description = "Google ADK adapter for Tribunl: Precedent check before submit, independent TEE complete/reject verdict before pay or merge, before-tool gate callback and App plugin, reputation and badge lookup"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Tribunl" }]
+keywords = ["google-adk", "adk", "tribunl", "evaluation", "verdict", "precedent", "plugin", "pay-on-complete"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+# Staging pins, to verify against an installed SDK before publish.
+# google-adk 2.x carries BasePlugin/App plugins and the documented
+# before_tool_callback contract; tribunl floor carries Pay on
+# Complete finality. Alternative shape scoped Dec 21: a
+# tribunl[google-adk] extra on the core package instead of this
+# standalone name. Decide before any publish; do not claim either.
+dependencies = [
+    "google-adk>=2.0,<3",
+    "tribunl>=0.4.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.urls]
+Homepage = "https://thetribunl.com"
+Documentation = "https://thetribunl.com/docs/"
+
+[tool.setuptools.packages.find]
+include = ["tribunl_google_adk*"]
+
+[tool.setuptools.package-data]
+tribunl_google_adk = ["py.typed"]
