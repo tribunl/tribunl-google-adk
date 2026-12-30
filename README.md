@@ -181,3 +181,6 @@ Stdlib unittest only, no installs, no network:
 python3 -m unittest discover -s tests -t . -v
 python3 examples/mock_demo.py
 ```
+
+If Tribunl is useful to your agents, a [star](https://github.com/tribunl/tribunl-google-adk) helps other developers find it.
+
